@@ -1,687 +1,799 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plantas Medicinais - Turma 101</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <div class="titulo-header">
-        <svg class="samambaia samambaia-esquerda" viewBox="0 0 150 100" aria-hidden="true">
-            <path d="M135 88 C105 70 88 52 72 31 C59 14 43 8 20 8" fill="none" stroke="#20b94b" stroke-width="5" stroke-linecap="round"/>
-            <path d="M113 71 C104 56 105 42 113 31 C121 21 128 18 137 17 C132 30 126 40 113 47" fill="#20b94b"/>
-            <path d="M96 58 C87 44 86 31 92 20 C98 10 106 6 115 5 C111 17 105 29 96 35" fill="#20b94b"/>
-            <path d="M79 44 C69 31 68 20 73 11 C79 3 86 0 95 1 C91 12 86 22 79 28" fill="#20b94b"/>
-            <path d="M105 67 C92 69 82 77 77 88 C91 85 101 80 110 71" fill="#20b94b"/>
-            <path d="M87 51 C74 52 64 59 59 69 C72 67 82 62 92 54" fill="#20b94b"/>
-            <path d="M69 37 C57 37 48 43 42 52 C54 51 64 46 74 40" fill="#20b94b"/>
-        </svg>
+    <header>
+        <div class="titulo-header">
+            <svg class="samambaia samambaia-esquerda" viewBox="0 0 150 100" aria-hidden="true">
+                <path d="M135 88 C105 70 88 52 72 31 C59 14 43 8 20 8" fill="none" stroke="#20b94b" stroke-width="5"
+                    stroke-linecap="round" />
+                <path d="M113 71 C104 56 105 42 113 31 C121 21 128 18 137 17 C132 30 126 40 113 47" fill="#20b94b" />
+                <path d="M96 58 C87 44 86 31 92 20 C98 10 106 6 115 5 C111 17 105 29 96 35" fill="#20b94b" />
+                <path d="M79 44 C69 31 68 20 73 11 C79 3 86 0 95 1 C91 12 86 22 79 28" fill="#20b94b" />
+                <path d="M105 67 C92 69 82 77 77 88 C91 85 101 80 110 71" fill="#20b94b" />
+                <path d="M87 51 C74 52 64 59 59 69 C72 67 82 62 92 54" fill="#20b94b" />
+                <path d="M69 37 C57 37 48 43 42 52 C54 51 64 46 74 40" fill="#20b94b" />
+            </svg>
 
-        <div>
-            <h1>🌿 Plantas Medicinais</h1>
+            <div>
+                <h1>🌿 Plantas Medicinais</h1>
+            </div>
+
+            <svg class="samambaia samambaia-direita" viewBox="0 0 150 100" aria-hidden="true">
+                <path d="M135 88 C105 70 88 52 72 31 C59 14 43 8 20 8" fill="none" stroke="#20b94b" stroke-width="5"
+                    stroke-linecap="round" />
+                <path d="M113 71 C104 56 105 42 113 31 C121 21 128 18 137 17 C132 30 126 40 113 47" fill="#20b94b" />
+                <path d="M96 58 C87 44 86 31 92 20 C98 10 106 6 115 5 C111 17 105 29 96 35" fill="#20b94b" />
+                <path d="M79 44 C69 31 68 20 73 11 C79 3 86 0 95 1 C91 12 86 22 79 28" fill="#20b94b" />
+                <path d="M105 67 C92 69 82 77 77 88 C91 85 101 80 110 71" fill="#20b94b" />
+                <path d="M87 51 C74 52 64 59 59 69 C72 67 82 62 92 54" fill="#20b94b" />
+                <path d="M69 37 C57 37 48 43 42 52 C54 51 64 46 74 40" fill="#20b94b" />
+            </svg>
         </div>
+    </header>
 
-        <svg class="samambaia samambaia-direita" viewBox="0 0 150 100" aria-hidden="true">
-            <path d="M135 88 C105 70 88 52 72 31 C59 14 43 8 20 8" fill="none" stroke="#20b94b" stroke-width="5" stroke-linecap="round"/>
-            <path d="M113 71 C104 56 105 42 113 31 C121 21 128 18 137 17 C132 30 126 40 113 47" fill="#20b94b"/>
-            <path d="M96 58 C87 44 86 31 92 20 C98 10 106 6 115 5 C111 17 105 29 96 35" fill="#20b94b"/>
-            <path d="M79 44 C69 31 68 20 73 11 C79 3 86 0 95 1 C91 12 86 22 79 28" fill="#20b94b"/>
-            <path d="M105 67 C92 69 82 77 77 88 C91 85 101 80 110 71" fill="#20b94b"/>
-            <path d="M87 51 C74 52 64 59 59 69 C72 67 82 62 92 54" fill="#20b94b"/>
-            <path d="M69 37 C57 37 48 43 42 52 C54 51 64 46 74 40" fill="#20b94b"/>
-        </svg>
-    </div>
-</header>
+    <main>
+        <section class="introducao">
+            <h2>Trabalho IFA de Biologia</h2>
 
-<main>
-    <section class="introducao">
-        <h2>Trabalho IFA de Biologia</h2>
+            <input type="text" id="pesquisa" placeholder="🔎 Pesquisar planta ou aluno...">
+        </section>
 
-        <input
-            type="text"
-            id="pesquisa"
-            placeholder="🔎 Pesquisar planta ou aluno..."
-        >
-    </section>
+        <section class="lista-plantas">
 
-    <section class="lista-plantas">
+            <div class="planta" data-planta="camomila" data-aluno="andrea">
+                <div class="cabecalho-planta">
+                    <h3>Camomila</h3>
+                    <span>Andrea</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
 
-        <div class="planta" data-planta="camomila" data-aluno="andrea">
-            <div class="cabecalho-planta">
-                <h3>Camomila</h3>
-                <span>Andrea</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
 
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Camomila</div>
+                        <p class="respostas"><strong>Nome científico:</strong> <em>Matricaria
+                                chamomilla</em>.<br><strong>Família:</strong> Asteraceae.<br><strong>Origem:</strong>
+                            Europa e Ásia, mas é cultivada em várias partes do mundo, inclusive no
+                            Brasil.<br><strong>Características:</strong> É uma planta de flores pequenas, com pétalas
+                            brancas e centro amarelo. Possui um aroma suave e agradável.<br><strong>Benefícios:</strong>
+                            Pode ajudar no relaxamento, na melhora do sono e no alívio de desconfortos digestivos
+                            leves.<br><strong>Parte utilizada:</strong> Principalmente as flores.<br><strong>Forma de
+                                uso:</strong> É utilizada principalmente no preparo de
+                            chás.<br><strong>Curiosidade:</strong> A camomila é uma das plantas medicinais mais
+                            conhecidas e utilizadas no mundo, sendo muito popular por seu aroma e efeito
+                            calmante.<br><strong>Importante:</strong> Seu uso deve ser feito com moderação, e o chá não
+                            substitui tratamentos médicos.</p>
+                    </div>
                 </div>
+            </div>
 
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Camomila</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
+            <div class="planta" data-planta="hortelã" data-aluno="manuela">
+                <div class="cabecalho-planta">
+                    <h3>Hortelã</h3>
+                    <span>Manuela</span>
                 </div>
-            </div>
-        </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
 
-        <div class="planta" data-planta="hortelã" data-aluno="manuela">
-            <div class="cabecalho-planta">
-                <h3>Hortelã</h3>
-                <span>Manuela</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
 
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Hortelã</div>
+                        <p class="respostas">As respostas serão adicionadas aqui.</p>
+                    </div>
                 </div>
+            </div>
 
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Hortelã</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
+            <div class="planta" data-planta="canacidreira" data-aluno="iasmyn">
+                <div class="cabecalho-planta">
+                    <h3>Canacidreira</h3>
+                    <span>Iasmyn</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Canacidreira</div>
+                        <p class="respostas"><strong>Planta medicinal:</strong> Capim-cidreira<br><strong>Nome
+                                popular:</strong> Capim-cidreira ou capim-santo.<br><strong>Nome científico:</strong>
+                            <em>Cymbopogon citratus</em>.<br><strong>Família:</strong>
+                            Poaceae.<br><strong>Origem:</strong> Ásia, mas é muito cultivada no
+                            Brasil.<br><strong>Características:</strong> É uma planta de folhas longas, finas e verdes,
+                            com cheiro e sabor semelhantes ao limão.<br><strong>Benefícios:</strong> Pode ajudar no
+                            relaxamento, na melhora do sono e no alívio de desconfortos digestivos.<br><strong>Parte
+                                utilizada:</strong> Principalmente as folhas.<br><strong>Forma de uso:</strong> É
+                            utilizada principalmente no preparo de chás.<br><strong>Curiosidade:</strong> É uma planta
+                            muito popular nos quintais brasileiros e também pode ser usada para aromatizar
+                            ambientes.<br><strong>Importante:</strong> Seu uso medicinal deve ser feito com moderação, e
+                            o chá não substitui tratamentos médicos.</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <div class="planta" data-planta="canacidreira" data-aluno="iasmyn">
-            <div class="cabecalho-planta">
-                <h3>Canacidreira</h3>
-                <span>Iasmyn</span>
+            <div class="planta" data-planta="boldo" data-aluno="eloisa">
+                <div class="cabecalho-planta">
+                    <h3>Boldo</h3>
+                    <span>Eloisa</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Boldo</div>
+                        <p class="respostas">Cientificamente, o boldo-do-chile (verdadeiro) é chamado de <em>Peumus
+                                boldus</em>, enquanto o boldo-brasileiro (mais comum em jardins) é o <em>Plectranthus
+                                barbatus</em>. O segredo terapêutico da planta está nas folhas, onde se concentram os
+                            princípios ativos digestivos. Uma curiosidade interessante é que, apesar do mesmo nome e do
+                            gosto amargo, eles pertencem a famílias botânicas totalmente diferentes. Quanto à sua
+                            descoberta, o boldo-do-chile era usado há séculos pelos povos indígenas Mapuche, tendo sido
+                            catalogado cientificamente em 1782, ao passo que o boldo-brasileiro, originário da África e
+                            da Ásia, foi descrito em 1810.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Canacidreira</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="boldo" data-aluno="eloisa">
-            <div class="cabecalho-planta">
-                <h3>Boldo</h3>
-                <span>Eloisa</span>
+            <div class="planta" data-planta="gengibre" data-aluno="arthur">
+                <div class="cabecalho-planta">
+                    <h3>Gengibre</h3>
+                    <span>Arthur</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Gengibre</div>
+                        <p class="respostas">O gengibre é uma planta de origem asiática, conhecida cientificamente como
+                            <em>Zingiber officinale</em>. É muito utilizado na culinária, no preparo de chás, sucos e
+                            temperos. Também possui propriedades medicinais, sendo conhecido por ajudar no alívio de
+                            náuseas e por apresentar ação anti-inflamatória. É uma planta bastante popular no mundo e
+                            utilizada há mais de dois mil anos.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Boldo</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="gengibre" data-aluno="arthur">
-            <div class="cabecalho-planta">
-                <h3>Gengibre</h3>
-                <span>Arthur</span>
+            <div class="planta" data-planta="alecrim" data-aluno="marcella">
+                <div class="cabecalho-planta">
+                    <h3>Alecrim</h3>
+                    <span>Marcella</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Alecrim</div>
+                        <p class="respostas"><strong>Nome popular:</strong> Alecrim<br><strong>Nome científico:</strong>
+                            <em>Salvia rosmarinus</em> (antigamente <em>Rosmarinus
+                                officinalis</em>)<br><strong>Família:</strong> Lamiaceae<br><strong>Origem:</strong>
+                            Região do Mediterrâneo<br><strong>Tipo de planta:</strong> Arbusto
+                            aromático<br><strong>Características:</strong> Possui folhas finas, verdes, com aroma forte
+                            e agradável. Pode apresentar pequenas flores azuladas, lilás ou
+                            brancas.<br><strong>Cultivo:</strong> Gosta de sol, clima quente e solo bem drenado. Não
+                            necessita de muita água.<br><strong>Utilização:</strong> É utilizado como tempero, na
+                            decoração e em usos tradicionais, como chás e preparações
+                            aromáticas.<br><strong>Curiosidade:</strong> O alecrim é conhecido por seu aroma marcante e
+                            por ser utilizado há muito tempo na culinária e em práticas
+                            tradicionais.<br><strong>Resumo:</strong> O alecrim é uma planta aromática originária do
+                            Mediterrâneo, muito utilizada na culinária por seu cheiro e sabor característicos. É uma
+                            planta resistente, que gosta de sol e não precisa de muita água, sendo fácil de cultivar.
+                        </p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Gengibre</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="alecrim" data-aluno="marcella">
-            <div class="cabecalho-planta">
-                <h3>Alecrim</h3>
-                <span>Marcella</span>
+            <div class="planta" data-planta="capim limão" data-aluno="ana luiza">
+                <div class="cabecalho-planta">
+                    <h3>Capim-limão</h3>
+                    <span>Ana Luiza</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Capim-limão</div>
+                        <p class="respostas">As respostas serão adicionadas aqui.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Alecrim</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="capim limão" data-aluno="ana luiza">
-            <div class="cabecalho-planta">
-                <h3>Capim-limão</h3>
-                <span>Ana Luiza</span>
+            <div class="planta" data-planta="lavanda" data-aluno="ademir">
+                <div class="cabecalho-planta">
+                    <h3>Lavanda</h3>
+                    <span>Ademir</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Lavanda</div>
+                        <p class="respostas">A lavanda (<em>Lavandula angustifolia</em>) é uma planta medicinal usada em
+                            fitoterapia, perfumaria e inovação tecnológica (como extração de óleos essenciais e
+                            formulações de bem-estar). O seu principal "segredo" está nas flores (onde se concentra o
+                            óleo essencial), o nome deriva do latim <em>lavare</em> ("lavar") pelo uso histórico em
+                            banhos e higienização, e o seu uso remonta à Antiguidade (há mais de 2.000 anos), sem uma
+                            data exata de descoberta.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Capim-limão</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="lavanda" data-aluno="ademir">
-            <div class="cabecalho-planta">
-                <h3>Lavanda</h3>
-                <span>Ademir</span>
+            <div class="planta" data-planta="arnica" data-aluno="marcos">
+                <div class="cabecalho-planta">
+                    <h3>Arnica</h3>
+                    <span>Marcos</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Arnica</div>
+                        <p class="respostas">As respostas serão adicionadas aqui.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Lavanda</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="arnica" data-aluno="marcos">
-            <div class="cabecalho-planta">
-                <h3>Arnica</h3>
-                <span>Marcos</span>
+            <div class="planta" data-planta="eucalipto" data-aluno="abner">
+                <div class="cabecalho-planta">
+                    <h3>Eucalipto</h3>
+                    <span>Abner</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Eucalipto</div>
+                        <p class="respostas">O eucalipto, cujo nome científico é <em>Eucalyptus globulus</em>, é uma
+                            planta medicinal originária da Austrália. As partes mais utilizadas são as folhas, que
+                            possuem óleos essenciais, principalmente o eucaliptol, utilizado em produtos que ajudam a
+                            aliviar sintomas de gripe e congestão nasal. Uma curiosidade sobre essa planta é que algumas
+                            espécies podem ultrapassar 60 metros de altura e possuem um cheiro forte e característico. O
+                            eucalipto já era utilizado pelos povos indígenas australianos há milhares de anos e começou
+                            a ser levado para outros países a partir do século XVIII.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Arnica</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="eucalipto" data-aluno="abner">
-            <div class="cabecalho-planta">
-                <h3>Eucalipto</h3>
-                <span>Abner</span>
+            <div class="planta" data-planta="maracujá" data-aluno="ana clara">
+                <div class="cabecalho-planta">
+                    <h3>Maracujá</h3>
+                    <span>Ana Clara</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Maracujá</div>
+                        <p class="respostas">O maracujá, cujo género científico é <em>Passiflora</em>, é uma planta
+                            trepadeira nativa das Américas que se destaca pelo fruto delicioso e pelas propriedades
+                            medicinais. O grande "segredo" da planta está nas folhas. É nelas que se concentram os
+                            princípios ativos (como flavonóides) que atuam no sistema nervoso, proporcionando um efeito
+                            calmante e relaxante natural. Uma curiosidade fascinante é a complexidade da sua flor,
+                            chamada pelos jesuítas no século XVI de "flor-da-paixão" devido a semelhanças simbólicas com
+                            a Paixão de Cristo. Conhecida e aproveitada pelos povos indígenas muito antes da chegada dos
+                            europeus, a planta continua a ser um símbolo da biodiversidade americana.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Eucalipto</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="maracujá" data-aluno="ana clara">
-            <div class="cabecalho-planta">
-                <h3>Maracujá</h3>
-                <span>Ana Clara</span>
+            <div class="planta" data-planta="menta" data-aluno="jonatas">
+                <div class="cabecalho-planta">
+                    <h3>Menta</h3>
+                    <span>Jonatas</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Menta</div>
+                        <p class="respostas"><strong>a) Qual é o nome científico?</strong><br><em>Menta x piperita</em>
+                            (hortelã-pimenta).<br><strong>b) Qual é a parte utilizada?</strong><br>São utilizadas
+                            principalmente as folhas, mas também as flores.<br><strong>c) Uma curiosidade sobre essa
+                                planta:</strong><br>A menta possui um cheiro refrescante e é muito utilizada em chás,
+                            doces, balas e produtos de higiene. Também é conhecida por ajudar na digestão.<br><strong>d)
+                                Quando foi descoberta?</strong><br>Não existe uma data exata para sua descoberta. A
+                            menta é conhecida e utilizada há milhares de anos, desde a Antiguidade.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Maracujá</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="menta" data-aluno="jonatas">
-            <div class="cabecalho-planta">
-                <h3>Menta</h3>
-                <span>Jonatas</span>
+            <div class="planta" data-planta="erva doce" data-aluno="luiz paulo">
+                <div class="cabecalho-planta">
+                    <h3>Erva-doce</h3>
+                    <span>Luiz Paulo</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Erva-doce</div>
+                        <p class="respostas">A erva-doce, cujo nome científico é <em>Pimpinella anisum</em>, é uma
+                            planta muito conhecida por seu cheiro e sabor adocicados. Ela é utilizada na preparação de
+                            chás, bolos e outros alimentos. Entre suas curiosidades, está sua origem na região do
+                            Mediterrâneo. A erva-doce serve principalmente para auxiliar na digestão, aliviar gases e
+                            cólicas leves. Além disso, é bastante utilizada na medicina popular e na culinária.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Menta</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="erva doce" data-aluno="luiz paulo">
-            <div class="cabecalho-planta">
-                <h3>Erva-doce</h3>
-                <span>Luiz Paulo</span>
+            <div class="planta" data-planta="canela" data-aluno="lucas luiz">
+                <div class="cabecalho-planta">
+                    <h3>Canela</h3>
+                    <span>Lucas Luiz</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Canela</div>
+                        <p class="respostas">A canela, obtida da casca interna seca de árvores do gênero
+                            <em>Cinnamomum</em> — principalmente das espécies <em>Cinnamomum verum</em>
+                            (canela-verdadeira, mais suave e adocicada) e <em>Cinnamomum cassia</em> (mais comum e
+                            picante) —, é uma especiaria histórica que já valeu mais que ouro na Antiguidade e foi usada
+                            até na mumificação egípcia. Hoje, é amplamente utilizada na culinária (em pó ou em pau, para
+                            aromatizar doces, bebidas e pratos salgados), além da perfumaria, cosméticos e aromaterapia.
+                            Rica em antioxidantes e cinamaldeído, serve para dar sabor aos alimentos e oferece
+                            benefícios potenciais à saúde, como ação anti-inflamatória, termogênica, antimicrobiana e
+                            auxílio no controle da glicemia, desde que consumida com moderação.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Erva-doce</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="canela" data-aluno="lucas luiz">
-            <div class="cabecalho-planta">
-                <h3>Canela</h3>
-                <span>Lucas Luiz</span>
+            <div class="planta" data-planta="tansagem" data-aluno="guilherme">
+                <div class="cabecalho-planta">
+                    <h3>Tansagem</h3>
+                    <span>Guilherme</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Tansagem</div>
+                        <p class="respostas">A Tansagem, cujo nome científico é <em>Plantago major</em>, é uma planta
+                            medicinal também conhecida como tanchagem. É conhecida por suas propriedades
+                            tradicionalmente utilizadas para auxiliar no alívio de irritações na garganta, tosse e
+                            pequenas inflamações. Uma curiosidade é que suas folhas possuem nervuras bem marcadas e ela
+                            cresce facilmente em jardins e terrenos. É utilizada principalmente na medicina popular, em
+                            preparações como chás, e também na fabricação de produtos naturais e fitoterápicos. Suas
+                            folhas ainda podem ser utilizadas na alimentação em algumas culturas.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Canela</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="tansagem" data-aluno="guilherme">
-            <div class="cabecalho-planta">
-                <h3>Tansagem</h3>
-                <span>Guilherme</span>
+            <div class="planta" data-planta="arruda" data-aluno="stefani nunes">
+                <div class="cabecalho-planta">
+                    <h3>Arruda</h3>
+                    <span>Stefani Nunes</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Arruda</div>
+                        <p class="respostas">As respostas serão adicionadas aqui.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Tansagem</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="arruda" data-aluno="stefani nunes">
-            <div class="cabecalho-planta">
-                <h3>Arruda</h3>
-                <span>Stefani Nunes</span>
+            <div class="planta" data-planta="melissa" data-aluno="isabela">
+                <div class="cabecalho-planta">
+                    <h3>Melissa</h3>
+                    <span>Isabela</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Melissa</div>
+                        <p class="respostas">O nome científico da melissa (também conhecida como erva-cidreira
+                            verdadeira) é <em>Melissa officinalis</em>.<br>O segredo da melissa (<em>Melissa
+                                officinalis</em>) está principalmente nas folhas (e nas sumidades floridas, os ramos
+                            jovens com flores). São essas partes que concentram os óleos essenciais — como citral,
+                            citronelal e geraniol — e compostos fenólicos, como o ácido rosmarínico, responsáveis pelas
+                            suas propriedades calmantes, digestivas e antioxidantes.<br><strong>Curiosidade:</strong> O
+                            nome "Melissa" vem do grego antigo e significa "abelha", uma homenagem direta ao poder
+                            magnético que suas pequenas flores e folhas aromáticas exercem sobre esses insetos. Por
+                            conta disso, apicultores desde a Antiguidade esfregam folhas frescas da planta em colmeias
+                            vazias para atrair enxames migrantes e incentivá-los a construir um novo lar ali.<br>A
+                            planta Melissa não possui uma data exata de descoberta, mas seu uso e registro histórico
+                            remontam a mais de 2.000 anos na região do Mediterrâneo e na Grécia Antiga.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Arruda</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="melissa" data-aluno="isabela">
-            <div class="cabecalho-planta">
-                <h3>Melissa</h3>
-                <span>Isabela</span>
+            <div class="planta" data-planta="cavalinha" data-aluno="sthefany medeiros">
+                <div class="cabecalho-planta">
+                    <h3>Cavalinha</h3>
+                    <span>Sthefany Medeiros</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Cavalinha</div>
+                        <p class="respostas"><strong>Nome científico:</strong> No Brasil, a espécie chamada cavalinha é
+                            geralmente identificada como <em>Equisetum giganteum</em> L. Há outras espécies conhecidas
+                            pelo mesmo nome, como <em>Equisetum arvense</em> L.; por isso, o nome científico pode variar
+                            conforme a região.<br><strong>Parte utilizada:</strong> São usadas principalmente as
+                            <strong>hastes verdes estéreis</strong> — os caules que não produzem esporos. Elas não têm
+                            flores verdadeiras: a cavalinha se reproduz por esporos.<br><strong>Curiosidade:</strong> A
+                            cavalinha tem caules ásperos por causa da presença de sílica. Antigamente, algumas espécies
+                            eram usadas para esfregar e limpar objetos, como uma espécie de lixa
+                            natural.<br><strong>Quando foi descoberta?</strong> Não há uma data única conhecida para a
+                            “descoberta” da cavalinha. É um grupo de plantas muito antigo, que já existia há centenas de
+                            milhões de anos. Ela era conhecida e usada desde a Antiguidade, então é mais correto dizer
+                            que seu uso medicinal é antigo, em vez de apontar um ano
+                            específico.<br><strong>Atenção:</strong> Apesar de ser chamada de planta medicinal, a
+                            cavalinha pode causar efeitos indesejados e não é indicada para todo mundo. Não use como
+                            tratamento sem orientação de um profissional de saúde.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Melissa</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="cavalinha" data-aluno="sthefany medeiros">
-            <div class="cabecalho-planta">
-                <h3>Cavalinha</h3>
-                <span>Sthefany Medeiros</span>
+            <div class="planta" data-planta="aroeira" data-aluno="isabelly">
+                <div class="cabecalho-planta">
+                    <h3>Aroeira</h3>
+                    <span>Isabelly</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Aroeira</div>
+                        <p class="respostas">A aroeira, de nome científico <em>Schinus terebinthifolia</em>, é uma
+                            planta medicinal brasileira conhecida por suas propriedades naturais. Suas partes mais
+                            utilizadas são a casca e as folhas, tradicionalmente usadas em preparações medicinais. Uma
+                            curiosidade é que a aroeira também é conhecida como pimenta-rosa, pois produz pequenos
+                            frutos avermelhados.<br>A aroeira é nativa da América do Sul e foi descrita cientificamente
+                            em 1820, pelo botânico Giuseppe Raddi. Não existe uma data exata para sua descoberta, pois
+                            já era conhecida e utilizada muito antes disso.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Cavalinha</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="aroeira" data-aluno="isabelly">
-            <div class="cabecalho-planta">
-                <h3>Aroeira</h3>
-                <span>Isabelly</span>
+            <div class="planta" data-planta="jatobá" data-aluno="gustavo">
+                <div class="cabecalho-planta">
+                    <h3>Jatobá</h3>
+                    <span>Gustavo</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Jatobá</div>
+                        <p class="respostas">As respostas serão adicionadas aqui.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Aroeira</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="jatobá" data-aluno="gustavo">
-            <div class="cabecalho-planta">
-                <h3>Jatobá</h3>
-                <span>Gustavo</span>
+            <div class="planta" data-planta="pata de vaca" data-aluno="sérgio">
+                <div class="cabecalho-planta">
+                    <h3>Babosa</h3>
+                    <span>Sérgio</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto da Pata de Vaca</div>
+                        <p class="respostas"><strong>Nota:</strong> O texto enviado pelo Sérgio refere-se à
+                            <strong>Babosa (<em>Aloe vera</em>)</strong>:<br>A planta babosa, também conhecida como
+                            <em>Aloe vera</em>, é muito conhecida por suas propriedades naturais e por ser utilizada na
+                            medicina popular e na indústria de cosméticos. A principal parte utilizada é a folha,
+                            especialmente o gel transparente que fica em seu interior. O gel transparente encontrado
+                            dentro das folhas é a parte mais conhecida da babosa. Ele é utilizado na fabricação de
+                            cosméticos e produtos para cuidados com a pele e os cabelos. Os antigos egípcios chamavam a
+                            babosa de “planta da imortalidade”. Existe um registro de seu uso há mais de 4 mil anos, na
+                            antiga Mesopotâmia, por volta de 2200 a.C. Não existe uma data exata de descoberta. A babosa
+                            já era conhecida e utilizada pelos povos antigos há milhares de anos. Seu nome científico
+                            foi publicado oficialmente em 1768. Uma informação importante: a babosa possui uma
+                            substância amarelada na parte externa da folha, diferente do gel transparente. Essa
+                            substância não deve ser ingerida, pois pode causar efeitos prejudiciais à saúde.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Jatobá</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="pata de vaca" data-aluno="sérgio">
-            <div class="cabecalho-planta">
-                <h3>Pata de Vaca</h3>
-                <span>Sérgio</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Pata de Vaca</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="quebra pedra" data-aluno="renan">
-            <div class="cabecalho-planta">
-                <h3>Quebra-pedra</h3>
-                <span>Renan</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto da Quebra-pedra</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="cravo da índia" data-aluno="vitor hugo">
-            <div class="cabecalho-planta">
-                <h3>Cravo-da-índia</h3>
-                <span>Vitor Hugo</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Cravo-da-índia</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="guaco" data-aluno="emanoel">
-            <div class="cabecalho-planta">
-                <h3>Guaco</h3>
-                <span>Emanoel</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Guaco</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="chá verde" data-aluno="yasmin">
-            <div class="cabecalho-planta">
-                <h3>Chá verde</h3>
-                <span>Yasmin</span>
+            <div class="planta" data-planta="guaco" data-aluno="emanoel">
+                <div class="cabecalho-planta">
+                    <h3>Guaco</h3>
+                    <span>Emanoel</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Guaco</div>
+                        <p class="respostas">As respostas serão adicionadas aqui.</p>
+                    </div>
+                </div>
             </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Chá verde</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
 
-        <div class="planta" data-planta="manjericão" data-aluno="joão antônio">
-            <div class="cabecalho-planta">
-                <h3>Manjericão</h3>
-                <span>João Antônio</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
+            <div class="planta" data-planta="chá verde" data-aluno="yasmin">
+                <div class="cabecalho-planta">
+                    <h3>Chá verde</h3>
+                    <span>Yasmin</span>
                 </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Manjericão</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="planta" data-planta="alecrim-do-campo" data-aluno="henryke">
-            <div class="cabecalho-planta">
-                <h3>Alecrim-do-campo</h3>
-                <span>Henryke</span>
-            </div>
-            <div class="detalhes">
-                <div class="vinha vinha-esquerda">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="vinha vinha-direita">
-                    <span class="folha folha-1">🍃</span>
-                    <span class="folha folha-2">🍃</span>
-                    <span class="folha folha-3">🍃</span>
-                </div>
-                <div class="conteudo-detalhes">
-                    <div class="foto">Foto do Alecrim-do-campo</div>
-                    <p class="respostas">As respostas serão adicionadas aqui.</p>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Chá verde</div>
+                        <p class="respostas">As respostas serão adicionadas aqui.</p>
+                    </div>
                 </div>
             </div>
-        </div>
 
-    </section>
-</main>
+            <div class="planta" data-planta="manjericão" data-aluno="joão antônio">
+                <div class="cabecalho-planta">
+                    <h3>Manjericão</h3>
+                    <span>João Antônio</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Manjericão</div>
+                        <p class="respostas"><strong>Nome científico:</strong> O nome científico do manjericão é
+                            <em>Ocimum basilicum</em>.<br><strong>Curiosidades:</strong> O manjericão (<em>Ocimum
+                                basilicum</em>) tem nome derivado do grego <em>basilikos</em>, que significa "rei", por
+                            seu uso histórico em casas reais e pela importância cultural da erva.<br><strong>Para que
+                                serve:</strong> O manjericão serve principalmente como tempero culinário e como planta
+                            aromática e medicinal de apoio. Ele contém óleos essenciais (como eugenol, linalol e
+                            geraniol) e antioxidantes que trazem efeitos anti-inflamatórios e calmantes.</p>
+                    </div>
+                </div>
+            </div>
 
-<footer>
-    <p>K</p>
-</footer>
+            <div class="planta" data-planta="alecrim-do-campo" data-aluno="henryke">
+                <div class="cabecalho-planta">
+                    <h3>Alecrim-do-campo</h3>
+                    <span>Henryke</span>
+                </div>
+                <div class="detalhes">
+                    <div class="vinha vinha-esquerda">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="vinha vinha-direita">
+                        <span class="folha folha-1">🍃</span>
+                        <span class="folha folha-2">🍃</span>
+                        <span class="folha folha-3">🍃</span>
+                    </div>
+                    <div class="conteudo-detalhes">
+                        <div class="foto">Foto do Alecrim-do-campo</div>
+                        <p class="respostas"><strong>Nome científico:</strong> O alecrim-do-campo é conhecido
+                            principalmente pelo nome científico <em>Baccharis dracunculifolia</em>. Pertence à família
+                            Asteraceae. Como nomes populares podem variar, a identificação deve ser confirmada pela
+                            planta.<br><strong>Como é a planta?</strong> É um arbusto ramificado, com folhas verdes e
+                            estreitas e pequenas flores agrupadas. Pode atingir aproximadamente 1 a 3,5 metros de
+                            altura.<br><strong>Onde surge?</strong> É nativo da América do Sul e ocorre no Brasil e em
+                            países vizinhos. No Brasil, aparece em diferentes regiões, em campos, áreas abertas, bordas
+                            de matas e locais em regeneração. Geralmente cresce bem com bastante luz.<br><strong>O que
+                                faz na natureza?</strong> Suas flores atraem abelhas e outros insetos. Também pode
+                            ajudar na recuperação de áreas abertas e degradadas, por ser uma espécie capaz de ocupar
+                            ambientes em regeneração.<br><strong>Curiosidade (própolis verde):</strong> É uma das
+                            principais plantas relacionadas à própolis verde brasileira. As abelhas coletam resinas de
+                            seus brotos e folhas e usam esse material na produção da própolis.<br><strong>Usos populares
+                                e propriedades estudadas:</strong> Na tradição popular, a planta é associada a usos
+                            digestivos e ao alívio de desconfortos. Pesquisas de laboratório estudam substâncias com
+                            possíveis atividades antioxidantes e anti-inflamatórias.</p>
+                    </div>
+                </div>
+            </div>
 
-<script src="script.js"></script>
+        </section>
+    </main>
+
+    <footer>
+        <p>K</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
+
 </html>
